@@ -1,3 +1,7 @@
+New-VMSwitch -Name 'LabNat' -SwitchType Internal
+New-NetIPAddress 192.168.50.1 -PrefixLength 24 -InterfaceAlias 'vEthernet (LabNAT)'
+New-NetNat -Name 'LabNAT' -InternalIPInterfaceAddressPrefix 192.168.50.0/24
+
 function New-LabVM($Name,$Iso,$MaxGB,$TPM) {
  $vhd = "C:\Lab\VMs\$Name.vhdx"
 #Create virtual Machines
