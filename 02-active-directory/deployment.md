@@ -27,16 +27,6 @@ The deployment included:
 - ADDSDeployment module
 - ActiveDirectory module
 
-## Troubleshooting Experience
-
-During initial deployment scripting, PowerShell returned a parameter recognition error involving SafeModeAdministratorPassword.
-
-Troubleshooting included:
-
-- Inspecting the ADDSDeployment module.
-- Importing the module.
-- Reviewing Install-ADDSForest command syntax.
-- Confirming that the parameter was supported.
 
 ## Current Status
 
