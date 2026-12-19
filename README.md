@@ -50,6 +50,18 @@ The objective is to demonstrate practical skills in IT systems administration, t
 Each stage will include relevant configuration documentation, PowerShell scripts, screenshots, validation results and troubleshooting notes.
 
 ## Project Status
+### Milestone 2: Active Directory Deployment
+
+- [x] Windows Server installation
+- [x] Active Directory Domain Services installation
+- [x] Domain controller promotion (DC01)
+- [x] Forest and domain creation
+- [x] DNS configuration
+- [x] DHCP installation and configuration
+- [x] Organizational Units, users and groups
+- [x] SYSVOL and NETLOGON verification
+- [ ] DFSR health validation
+- [ ] Complete DCDIAG validation
 
 **In progress.** This repository is updated as new lab activities are completed.
 
