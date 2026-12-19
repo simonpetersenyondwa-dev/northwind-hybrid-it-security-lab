@@ -60,8 +60,12 @@ Each stage will include relevant configuration documentation, PowerShell scripts
 - [x] DHCP installation and configuration
 - [x] Organizational Units, users and groups
 - [x] SYSVOL and NETLOGON verification
-- [ ] DFSR health validation
+- [x] DFSR Service Startup verified
+- [x] SYSVOL share previously confirmed
+- [x] NETLOGON share previously confirmed
+- [ ] DFSR error and warning investigation
 - [ ] Complete DCDIAG validation
+- [ ] Final domain controller health validation
 
 **In progress.** This repository is updated as new lab activities are completed.
 
