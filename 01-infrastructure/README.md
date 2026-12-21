@@ -18,8 +18,8 @@ Document the Hyper-V infrastructure supporting the Northwind Traders hybrid IT a
 | DC01 | Active Directory Domain Controller | Installed |
 | SYNC01 | Hybrid identity server | Installed |
 | LT-REMOTE01 | Remote workstation | Installed |
-| PC-HR01 | HR workstation | To verify |
-| PC-FIN01 | Finance workstation | To verify |
+| PC-HR01 | HR workstation | Installed |
+| PC-FIN01 | Finance workstation | Installed |
 
 ## Infrastructure Tasks
 
