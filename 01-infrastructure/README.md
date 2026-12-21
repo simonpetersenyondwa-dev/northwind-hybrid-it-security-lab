@@ -30,6 +30,21 @@ Document the Hyper-V infrastructure supporting the Northwind Traders hybrid IT a
 - [ ] Capture Hyper-V Manager screenshots.
 - [ ] Validate virtual machine connectivity.
 
-## Progress
+
+## Project Progress
+
+| Phase | Description | Status |
+|---|---|---|
+| 1 | Hyper-V VM installation | Completed |
+| 2 | Core infrastructure: AD DS, DNS and DHCP | Validated |
+| 3 | Enterprise Active Directory design | In progress |
+
+### Infrastructure Validation
+
+DC01 successfully passed the reported Active Directory DNS, advertising, connectivity, and services diagnostic tests.
+
+DHCP scope options and DNS forward/reverse resolution were also verified.
+
+See [DC01 Infrastructure Validation](dc01-infrastructure-validation.md) for the validation details.
 
 Infrastructure documentation is in progress. Configuration details will be added as they are verified.
