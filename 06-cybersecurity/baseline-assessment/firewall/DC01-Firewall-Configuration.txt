@@ -1,0 +1,8 @@
+﻿
+Name    Enabled DefaultInboundAction DefaultOutboundAction NotifyOnListen AllowInboundRules AllowLocalFirewallRules
+----    ------- -------------------- --------------------- -------------- ----------------- -----------------------
+Domain     True        NotConfigured         NotConfigured          False     NotConfigured           NotConfigured
+Private    True        NotConfigured         NotConfigured          False     NotConfigured           NotConfigured
+Public     True        NotConfigured         NotConfigured          False     NotConfigured           NotConfigured
+
+
