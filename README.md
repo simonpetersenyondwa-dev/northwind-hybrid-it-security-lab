@@ -6,7 +6,7 @@ This project documents the design, configuration, administration, and security o
 
 The lab represents a fictional company, Northwind Traders, with multiple departments and a hybrid IT infrastructure.
 
-The objective is to demonstrate practical skills in IT systems administration, technical support, identity management, cybersecurity, and PowerShell automation.
+This lab demonstrates practical skills in IT systems administration, technical support, identity management, cybersecurity, and PowerShell automation.
 
 ## Lab Environment
 
@@ -21,8 +21,8 @@ The objective is to demonstrate practical skills in IT systems administration, t
 | DC01 | Domain Controller | Installed |
 | SYNC01 | Hybrid identity server | Installed |
 | LT-REMOTE01 | Remote workstation | Installed |
-| PC-HR01 | HR workstation | Planned / to verify |
-| PC-FIN01 | Finance workstation | Planned / to verify |
+| PC-HR01 | HR workstation | Installed |
+| PC-FIN01 | Finance workstation | Installed |
 
 ### Current Configuration
 
@@ -36,7 +36,7 @@ The objective is to demonstrate practical skills in IT systems administration, t
 
 1. Hyper-V infrastructure and network configuration.
 2. Active Directory administration.
-3. Organizational Units, users and security groups.
+3. Organizational Units, users, and security groups.
 4. DNS and DHCP administration.
 5. Group Policy management.
 6. PowerShell administration and automation.
@@ -63,9 +63,9 @@ Each stage will include relevant configuration documentation, PowerShell scripts
 - [x] DFSR Service Startup verified
 - [x] SYSVOL share previously confirmed
 - [x] NETLOGON share previously confirmed
-- [ ] DFSR error and warning investigation
-- [ ] Complete DCDIAG validation
-- [ ] Final domain controller health validation
+- [x] DFSR error and warning investigation
+- [x] Complete DCDIAG validation
+- [x] Final domain controller health validation
 
 **In progress.** This repository is updated as new lab activities are completed.
 
