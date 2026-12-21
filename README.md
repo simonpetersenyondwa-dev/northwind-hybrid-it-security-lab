@@ -1,75 +1,77 @@
-# Northwind Traders – Hybrid IT & Cybersecurity Home Lab
+# Northwind Traders – Hybrid IT Administration & Cybersecurity Lab
 
 ## Project Overview
 
-This project documents the design, deployment, configuration, administration, and security of a simulated business IT environment using Microsoft Windows Server, Hyper-V, Active Directory, PowerShell, and Microsoft hybrid identity technologies.
+The Northwind Traders Hybrid IT Administration & Cybersecurity Lab is a hands-on infrastructure project designed to simulate the IT environment of a fictional 60-user organization.
 
-The lab represents a fictional company, Northwind Traders, with approximately 60 employees across multiple departments and a hybrid IT infrastructure.
+The project documents the design, deployment, configuration, administration, troubleshooting and security assessment of an enterprise-style Windows infrastructure using Microsoft Windows Server, Hyper-V, Active Directory, PowerShell and Microsoft hybrid identity technologies.
+
+The environment is hosted on Microsoft Hyper-V and is being developed incrementally. Each implementation stage includes relevant technical documentation, PowerShell scripts, screenshots, diagnostic reports, validation results and security assessments.
 
 This project demonstrates practical skills in:
 
 - Windows Server administration
-- Active Directory and Group Policy
+- Active Directory and identity management
 - DNS and DHCP administration
-- Microsoft Entra ID and hybrid identity
 - PowerShell automation
-- IT infrastructure security
-- Endpoint administration
+- Group Policy management
+- Windows security and endpoint protection
+- Network and infrastructure troubleshooting
+- Microsoft Entra ID and hybrid identity
 - Security monitoring and incident response
-- IT support and troubleshooting
+- IT support and technical documentation
 
-## Lab Environment
+## Project Objectives
 
-**Virtualization:** Microsoft Hyper-V  
-**Host Memory:** 16 GB RAM  
-**Domain:** corp.nexatechit.com  
-**Network:** 192.168.50.0/24  
-**Environment:** Windows Server 2022 and Windows client virtual machines
+- Build and administer a simulated enterprise Windows infrastructure.
+- Implement centralized identity and access management.
+- Design an enterprise Active Directory organizational structure.
+- Configure and troubleshoot Active Directory, DNS and DHCP.
+- Implement security groups and role-based access control.
+- Develop PowerShell administration and diagnostic automation.
+- Assess and improve Windows Server security configurations.
+- Explore Microsoft Entra ID and hybrid identity integration.
+- Implement endpoint security and management practices.
+- Document practical troubleshooting, investigation and remediation scenarios.
 
-### Current Virtual Machines
+## Lab Architecture
 
-| Virtual Machine | Purpose | Status |
-|---|---|---|
-| DC01 | Active Directory Domain Controller, DNS and DHCP | Installed and configured |
-| SYNC01 | Hybrid identity and member server | Installed and domain joined |
-| LT-REMOTE01 | Remote workstation | Installed |
-| PC-HR01 | HR workstation | Installed |
-| PC-FIN01 | Finance workstation | Installed |
+The lab represents a fictional company with approximately 60 employees distributed across HR, Finance, Sales, IT and Management.
+
+### Virtual Machine Inventory
+
+| Virtual Machine | Role | Operating System | Status |
+|---|---|---|---|
+| DC01 | Domain Controller, AD DS, DNS and DHCP | Windows Server 2022 | Installed and configured |
+| SYNC01 | Member Server and planned identity synchronization | Windows Server 2022 | Installed and domain joined |
+| PC-HR01 | HR Department Workstation | Windows 11 | Installed |
+| PC-FIN01 | Finance Department Workstation | Windows 11 | Installed |
+| LT-REMOTE01 | Remote Workstation | Windows 11 | Installed |
 
 ### Network Configuration
 
 | Component | Configuration |
 |---|---|
+| Domain | corp.nexatechit.com |
+| NetBIOS | CORP |
 | Domain Controller | DC01 |
 | DC01 IPv4 Address | 192.168.50.10 |
 | Default Gateway | 192.168.50.1 |
 | DNS Server | 192.168.50.10 |
+| Network | 192.168.50.0/24 |
 | DHCP Scope | 192.168.50.100–192.168.50.200 |
-| Subnet Mask | 255.255.255.0 |
-| DNS Domain | corp.nexatechit.com |
+| Virtualization | Microsoft Hyper-V |
+| Host Memory | 16 GB RAM |
 
-## Current Infrastructure Configuration
+### Active Directory Organizational Structure
 
-- Hyper-V virtual machines deployed.
-- Active Directory Domain Services configured on DC01.
-- Forest and domain established.
-- SYNC01 joined to the Active Directory domain.
-- DNS forward lookup zones configured.
-- DNS reverse lookup zone configured and tested.
-- DHCP scope configured and activated.
-- DHCP gateway, DNS and domain suffix options verified.
-- Active Directory DNS diagnostics passed.
-- Domain controller advertising and services diagnostics passed.
-- SYNC01 computer account moved into the Northwind Servers OU.
-
-## Active Directory Organizational Structure
-
-The Northwind Traders OU structure currently includes:
+The Northwind Traders domain uses a departmental and administrative OU structure.
 
 ```text
 corp.nexatechit.com
 │
 ├── Northwind
+│   │
 │   ├── Users
 │   │   ├── HR
 │   │   ├── Finance
@@ -94,79 +96,234 @@ corp.nexatechit.com
     └── DC01
 ```
 
-The Management and AdminAccounts OUs have been created and verified.
+The Management and AdminAccounts OUs have been created and verified. SYNC01 has been moved from the default Computers container into the Northwind Servers OU.
 
 The built-in Domain Controllers OU remains at the domain root.
 
-## Project Workstreams
+## Technologies and Tools
 
-1. Hyper-V infrastructure and network configuration.
-2. Active Directory administration.
-3. Organizational Units, users and security groups.
-4. DNS and DHCP administration.
-5. Group Policy management.
-6. PowerShell administration and automation.
-7. Hybrid identity and Microsoft Entra ID.
-8. Windows security and endpoint protection.
-9. Security monitoring and incident response.
-10. IT support and troubleshooting scenarios.
+### Infrastructure and Virtualization
+- Microsoft Hyper-V
+- Microsoft Windows Server 2022
+- Windows 11
+- Hyper-V virtual networking
 
-## Documentation and Evidence
+### Identity and Network Services
+- Active Directory Domain Services
+- Active Directory Users and Computers
+- DNS
+- DHCP
+- Group Policy
+- Microsoft Entra ID (planned)
+- Hybrid identity synchronization (planned)
 
-Each stage includes relevant configuration documentation, PowerShell scripts, screenshots, validation results and troubleshooting notes.
+### Administration and Automation
+- Windows PowerShell
+- Active Directory PowerShell module
+- DNS Server PowerShell module
+- DHCP Server PowerShell module
+- Git
+- GitHub
 
-## Project Progress
+### Cybersecurity and Endpoint Protection
+- Microsoft Defender
+- Windows Defender Firewall
+- Windows Security Auditing
+- Windows security policies
+- Endpoint security
+- Microsoft Intune (planned)
+- Windows LAPS (planned)
 
-| Phase | Description | Status |
-|---|---|---|
-| 1 | Hyper-V VM installation | Completed |
-| 2 | Core infrastructure: AD DS, DNS and DHCP | Validated |
-| 3 | Enterprise Active Directory design | In progress |
-| 4 | Group Policy and file services | Planned |
-| 5 | Microsoft Entra ID integration | Planned |
-| 6 | Hybrid identity and Intune | Planned |
-| 7 | Security hardening and monitoring | Planned |
-| 8 | Incident response and helpdesk scenarios | Planned |
-| 9 | Final documentation and portfolio publication | Planned |
+## Implementation Progress
 
-### Milestone 1: Virtual Infrastructure Deployment
+### Phase 1 – Infrastructure and Virtual Machine Deployment
 
 - [x] Hyper-V environment prepared
-- [x] Virtual machines created
-- [x] Windows operating systems installed
-
-### Milestone 2: Active Directory Deployment
-
+- [x] Virtual machine deployment
 - [x] Windows Server installation
+- [x] Windows client installation
+- [x] Initial virtual machine configuration
+- [x] Lab network preparation
+
+**Status: Completed**
+
+### Phase 2 – Core Infrastructure and Active Directory Deployment
+
 - [x] Active Directory Domain Services installation
 - [x] Domain controller promotion (DC01)
 - [x] Forest and domain creation
 - [x] DNS configuration
 - [x] DHCP installation and configuration
-- [x] Reverse DNS configuration and verification
+- [x] DHCP scope creation and activation
+- [x] DHCP gateway, DNS and domain suffix options verified
+- [x] Member server domain joining
+- [x] Initial organizational unit creation
+- [x] DNS forward lookup validation
+- [x] DNS reverse lookup zone creation and validation
 - [x] SYSVOL and NETLOGON verification
 - [x] DFSR service startup verified
 - [x] DFSR error and warning investigation
 - [x] DCDIAG validation
 - [x] Domain controller health validation
+- [x] AD DS connectivity, advertising and services tests passed
 
-### Milestone 3: Enterprise Active Directory Design
+**Status: Validated**
+
+### Phase 3 – Security Baseline Assessment
+
+- [x] Microsoft Defender baseline assessment
+- [x] Defender security intelligence update
+- [x] Before-and-after remediation evidence
+- [x] Windows Firewall profile assessment
+- [x] Active firewall rule inventory
+- [x] Inbound firewall rule review
+- [x] WinRM firewall rule investigation
+- [ ] Complete firewall hardening assessment
+- [ ] Advanced audit policy improvements
+- [ ] Windows Server patch assessment
+
+**Status: In progress**
+
+### Phase 4 – Enterprise Active Directory Administration
 
 - [x] Departmental OUs created
-- [x] Management OU created
-- [x] Computers OU structure created
+- [x] HR, Finance, Sales and IT OU structure
+- [x] Management OU created and verified
+- [x] Computers OU structure established
 - [x] Servers OU created
-- [x] AdminAccounts OU created
-- [x] SYNC01 moved into the Servers OU
+- [x] AdminAccounts OU created and verified
+- [x] SYNC01 moved into the Northwind Servers OU
 - [x] Existing AD users, groups and computers audited
 - [ ] Departmental employee accounts created
-- [ ] Security groups created
+- [ ] Global security groups created
+- [ ] Domain Local resource groups created
 - [ ] Distribution groups created
 - [ ] AGDLP access model implemented
 - [ ] Delegated administration configured
+- [ ] Group Policy implementation
+- [ ] File shares and NTFS permissions
+- [ ] Account and password policy configuration
 
-## Project Documentation
+**Status: In progress**
 
-This repository is updated incrementally as each lab activity is completed. Configuration changes are validated and documented with supporting evidence.
+### Phase 5 – Hybrid Identity
 
-**Environment note:** This is a controlled, fictional business environment built for hands-on IT systems administration and cybersecurity training.
+- [ ] Microsoft Entra ID tenant configuration
+- [ ] Identity synchronization
+- [ ] Hybrid identity validation
+- [ ] Endpoint identity integration
+
+**Status: Planned**
+
+### Phase 6 – Endpoint Security and Management
+
+- [ ] Microsoft Intune exploration
+- [ ] Endpoint security policies
+- [ ] MFA and Conditional Access
+- [ ] Windows LAPS
+- [ ] Device compliance assessment
+
+**Status: Planned**
+
+### Phase 7 – Troubleshooting and Security Scenarios
+
+- [ ] Active Directory troubleshooting
+- [ ] DNS and DHCP troubleshooting
+- [ ] Account lockout investigation
+- [ ] Access permission troubleshooting
+- [ ] Security event investigation
+- [ ] Incident documentation and remediation
+- [ ] Helpdesk and technical support scenarios
+
+**Status: Planned**
+
+### Phase 8 – Final Documentation and Portfolio Publication
+
+- [ ] Consolidate implementation documentation
+- [ ] Publish PowerShell automation scripts
+- [ ] Organize diagnostic reports and screenshots
+- [ ] Document troubleshooting and remediation
+- [ ] Complete final infrastructure assessment
+- [ ] Update project README and portfolio evidence
+
+**Status: Planned**
+
+## Repository Structure
+
+```text
+northwind-hybrid-it-security-lab/
+│
+├── 01-infrastructure/
+│   ├── README.md
+│   ├── vm-inventory.md
+│   ├── network-design.md
+│   ├── dc01-infrastructure-validation.md
+│   └── screenshots/
+│
+├── 02-active-directory/
+│   ├── deployment.md
+│   ├── domain-controller-health.md
+│   └── troubleshooting/
+│
+├── 03-powershell/
+│   ├── README.md
+│   └── scripts/
+│
+├── 06-cybersecurity/
+│   └── baseline-assessment/
+│       ├── defender/
+│       └── firewall/
+│
+└── documentation/
+    └── week-1-completion-report.md
+```
+
+The repository structure will evolve as additional lab stages and technical workstreams are completed.
+
+## Security and Documentation Approach
+
+Security is incorporated throughout the project rather than treated as a separate final activity.
+
+Activities include:
+
+- Reviewing security configurations before remediation.
+- Collecting diagnostic and audit evidence.
+- Applying controlled security improvements.
+- Implementing least-privilege access principles.
+- Separating standard and privileged administrative identities.
+- Validating services after configuration changes.
+- Documenting findings, risks and remediation results.
+- Protecting credentials, secrets and sensitive configuration information.
+
+All activities are conducted within a controlled educational lab environment.
+
+## Learning Outcomes
+
+This project provides practical exposure to:
+
+- Windows Server and enterprise infrastructure administration.
+- Active Directory deployment and administration.
+- Enterprise organizational unit design.
+- Identity and access management.
+- Network services and troubleshooting.
+- PowerShell administration and reporting.
+- Endpoint security and firewall configuration.
+- Security baseline assessment and remediation.
+- Hybrid identity and cloud integration.
+- Technical documentation and change validation.
+
+## Project Status
+
+**Currently in development.**
+
+The Hyper-V infrastructure and core Active Directory services have been deployed and validated. Security baseline assessments have been performed, and enterprise Active Directory administration is currently being developed.
+
+Implementation evidence, scripts, screenshots, and technical findings are added incrementally as each stage is completed.
+
+This repository serves as a practical technical portfolio demonstrating ongoing development in IT systems administration, infrastructure security, and cybersecurity.
+
+---
+
+**Author:** Personal IT Administration & Cybersecurity Portfolio
+
+**Repository:** Northwind Traders – Hybrid IT Administration & Cybersecurity Lab
