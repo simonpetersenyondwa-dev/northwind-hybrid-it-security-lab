@@ -1,0 +1,30 @@
+SYNC01 to DC01 – WinRM Connectivity Validation
+
+Test source: SYNC01 Source IPv4 address: 192.168.50.11 Destination: DC01
+Destination IPv4 address: 192.168.50.10 Date: 2026-12-21
+
+Test 1 – TCP connectivity Command: Test-NetConnection DC01 -Port 5985
+
+Observed results: ComputerName: DC01 RemoteAddress: 192.168.50.10
+RemotePort: 5985 InterfaceAlias: Ethernet SourceAddress: 192.168.50.11
+TcpTestSucceeded: True
+
+Result: PASS
+
+Test 2 – WinRM service response Command: Test-WSMan DC01
+
+Observed result: The command returned WS-Management identity
+information, including: - Protocol version:
+http://schemas.dmtf.org/wbem/wsman/1/wsman.xsd - Product vendor:
+Microsoft Corporation
+
+Result: PASS
+
+Conclusion: After restricting the Domain/Private WinRM firewall rule to
+source address 192.168.50.11, SYNC01 successfully established TCP
+connectivity to DC01 on port 5985 and received a WinRM service response.
+
+Scope note: These tests validate connectivity from SYNC01. They do not
+independently test or prove that other source addresses are blocked. The
+Public-profile rule remains configured for LocalSubnet and requires
+separate review.
