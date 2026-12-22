@@ -1,0 +1,4 @@
+"RuleName","Enabled","Profile","Action","Protocol","LocalPort","RemoteAddress"
+"Windows Remote Management (HTTP-In)","True","Domain, Private","Allow","TCP","5985","Any"
+"Windows Remote Management - Compatibility Mode (HTTP-In)","False","Any","Allow","TCP","80","Any"
+"Windows Remote Management (HTTP-In)","True","Public","Allow","TCP","5985","LocalSubnet"
