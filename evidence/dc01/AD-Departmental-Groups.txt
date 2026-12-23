@@ -1,0 +1,10 @@
+﻿
+Name               GroupScope GroupCategory DistinguishedName                                                                    
+----               ---------- ------------- -----------------                                                                    
+GG-Dept-Finance        Global      Security CN=GG-Dept-Finance,OU=Security,OU=Groups,OU=Northwind,DC=corp,DC=nexatechit,DC=com   
+GG-Dept-HR             Global      Security CN=GG-Dept-HR,OU=Security,OU=Groups,OU=Northwind,DC=corp,DC=nexatechit,DC=com        
+GG-Dept-IT             Global      Security CN=GG-Dept-IT,OU=Security,OU=Groups,OU=Northwind,DC=corp,DC=nexatechit,DC=com        
+GG-Dept-Management     Global      Security CN=GG-Dept-Management,OU=Security,OU=Groups,OU=Northwind,DC=corp,DC=nexatechit,DC=com
+GG-Dept-Sales          Global      Security CN=GG-Dept-Sales,OU=Security,OU=Groups,OU=Northwind,DC=corp,DC=nexatechit,DC=com     
+
+

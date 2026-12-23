@@ -1,0 +1,10 @@
+﻿
+Name       DistinguishedName                                               
+----       -----------------                                               
+Finance    OU=Finance,OU=Users,OU=Northwind,DC=corp,DC=nexatechit,DC=com   
+HR         OU=HR,OU=Users,OU=Northwind,DC=corp,DC=nexatechit,DC=com        
+IT         OU=IT,OU=Users,OU=Northwind,DC=corp,DC=nexatechit,DC=com        
+Management OU=Management,OU=Users,OU=Northwind,DC=corp,DC=nexatechit,DC=com
+Sales      OU=Sales,OU=Users,OU=Northwind,DC=corp,DC=nexatechit,DC=com     
+
+

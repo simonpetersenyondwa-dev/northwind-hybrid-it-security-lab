@@ -1,0 +1,7 @@
+﻿
+Name          SamAccountName Enabled DistinguishedName                                                             
+----          -------------- ------- -----------------                                                             
+Olivia Carter olivia.carter     True CN=Olivia Carter,OU=HR,OU=Users,OU=Northwind,DC=corp,DC=nexatechit,DC=com     
+Daniel Brooks daniel.brooks     True CN=Daniel Brooks,OU=Finance,OU=Users,OU=Northwind,DC=corp,DC=nexatechit,DC=com
+
+
