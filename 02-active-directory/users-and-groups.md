@@ -199,8 +199,8 @@ Following troubleshooting, the employee inventory confirmed that all 10 planned 
 | Ten employee accounts | Verified |
 | Department attributes | Verified |
 | Account enabled status | Verified |
-| All user OU placements | Pending validation |
-| All departmental group memberships | Pending validation |
+| All user OU placements | Verified |
+| All departmental group memberships | Verified |
 | Delegated administration | Planned |
 | File-share and NTFS permissions | Planned |
 | Resource access testing | Planned |
