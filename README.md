@@ -338,11 +338,25 @@ This project provides practical exposure to:
 
 **Currently in development.**
 
-The Hyper-V infrastructure and core Active Directory services have been deployed and validated. Security baseline assessments have been performed, and enterprise Active Directory administration is currently being developed.
+The Hyper-V infrastructure and core Active Directory services have been deployed and validated. Initial Windows Server security baseline assessments and controlled security improvements have been performed.
 
-Implementation evidence, scripts, screenshots, and technical findings are added incrementally as each stage is completed.
+Enterprise Active Directory administration has progressed to the successful implementation and validation of:
 
-This repository serves as a practical technical portfolio demonstrating ongoing development in IT systems administration, infrastructure security, and cybersecurity.
+- Enterprise organizational unit hierarchy.
+- Five departmental organizational units.
+- Ten fictional employee accounts.
+- Seven Global Security Groups.
+- Four Domain Local Security Groups.
+- AGDLP security group nesting.
+- CSV-based PowerShell user provisioning.
+- Departmental user OU placement.
+- Departmental security group memberships.
+
+The next implementation milestone focuses on delegated administration, privileged account separation, and least-privilege access.
+
+Implementation evidence, PowerShell scripts, screenshots, diagnostic reports, and technical findings are added incrementally as each stage is completed.
+
+This repository serves as a practical technical portfolio demonstrating ongoing development in enterprise IT systems administration, identity and access management, infrastructure security and cybersecurity.
 
 ---
 
