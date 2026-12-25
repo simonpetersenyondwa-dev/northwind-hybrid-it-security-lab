@@ -186,25 +186,36 @@ The built-in Domain Controllers OU remains at the domain root.
 
 ### Phase 4 – Enterprise Active Directory Administration
 
-- [x] Departmental OUs created
-- [x] HR, Finance, Sales and IT OU structure
-- [x] Management OU created and verified
-- [x] Computers OU structure established
-- [x] Servers OU created
-- [x] AdminAccounts OU created and verified
+- [x] Enterprise organizational unit hierarchy established
+- [x] HR, Finance, Sales, IT and Management OUs created
+- [x] Computers, Workstations and Servers OUs established
+- [x] AdminAccounts and ServiceAccounts OUs created
+- [x] Security and Distribution group OUs created
 - [x] SYNC01 moved into the Northwind Servers OU
 - [x] Existing AD users, groups and computers audited
-- [ ] Departmental employee accounts created
-- [ ] Global security groups created
-- [ ] Domain Local resource groups created
+- [x] Seven Global Security Groups created
+- [x] Four Domain Local resource groups created
+- [x] AGDLP group nesting configured and validated
+- [x] CSV-based PowerShell user provisioning implemented
+- [x] Ten employee accounts created across five departments
+- [x] Employee account status verified
+- [x] Departmental OU placement validated
+- [x] Departmental security group memberships validated
+- [x] User and security group implementation documented
 - [ ] Distribution groups created
-- [ ] AGDLP access model implemented
-- [ ] Delegated administration configured
-- [ ] Group Policy implementation
-- [ ] File shares and NTFS permissions
+- [ ] Delegated administration configured and tested
+- [ ] Separate privileged administrative accounts configured
 - [ ] Account and password policy configuration
+- [ ] Group Policy implementation
+- [ ] Workstation domain joining and validation
+- [ ] File shares and NTFS permissions
+- [ ] AGDLP resource access testing
 
 **Status: In progress**
+
+**Current milestone:** Departmental identity and security group configuration validated.
+
+**Next milestone:** Delegated administration and least-privilege access.
 
 ### Phase 5 – Hybrid Identity
 
