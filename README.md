@@ -273,8 +273,19 @@ northwind-hybrid-it-security-lab/
 │
 ├── 02-active-directory/
 │   ├── deployment.md
-│   ├── domain-controller-health.md
-│   └── troubleshooting/
+│   ├── domain-controller-deployment.md
+│   ├── organizational-unit-design.md
+│   ├── users-and-groups.md
+│   ├── group-membership-validation.md
+│   ├── troubleshooting.md
+│   ├── reports/
+│   │   ├── AD-User-Inventory.csv
+│   │   ├── AD-Security-Group-Inventory.csv
+│   │   └── AD-Group-Membership.csv
+│   └── screenshots/
+│       ├── AD-Bulk-User-Creation.png
+│       ├── AD-User-OU-Validation.png
+│       └── AD-Group-Membership-Validation.png
 │
 ├── 03-powershell/
 │   ├── README.md
@@ -287,7 +298,7 @@ northwind-hybrid-it-security-lab/
 │
 └── documentation/
     └── week-1-completion-report.md
-```
+    ```
 
 The repository structure will evolve as additional lab stages and technical workstreams are completed.
 
