@@ -185,7 +185,6 @@ The built-in Domain Controllers OU remains at the domain root.
 **Status: In progress**
 
 ### Phase 4 – Enterprise Active Directory Administration
-
 - [x] Enterprise organizational unit hierarchy established
 - [x] HR, Finance, Sales, IT and Management OUs created
 - [x] Computers, Workstations and Servers OUs established
@@ -202,14 +201,44 @@ The built-in Domain Controllers OU remains at the domain root.
 - [x] Departmental OU placement validated
 - [x] Departmental security group memberships validated
 - [x] User and security group implementation documented
+- [x] Separate privileged administrative accounts created
+- [x] Administrative security group memberships validated
+- [x] Helpdesk password reset permissions delegated
+- [x] Helpdesk account unlocking permissions delegated
+- [x] Active Directory ACL configuration validated
+- [x] RSAT installed and validated on SYNC01
+- [x] Delegated administrator authentication verified
+- [x] Delegated employee password reset successfully tested
+- [x] Forced password change at next logon validated
+- [x] Default domain password policy assessed
+- [x] Account lockout configuration gap identified
+- [x] Effective password policy verified for test account
+- [ ] Default Domain Policy backup
+- [ ] Account lockout policy remediation
+- [ ] Delegated account unlocking functional test
+- [ ] Unauthorized administrative access testing
+- [ ] Member server administration delegation
 - [ ] Distribution groups created
-- [ ] Delegated administration configured and tested
-- [ ] Separate privileged administrative accounts configured
-- [ ] Account and password policy configuration
-- [ ] Group Policy implementation
+- [ ] Account and password policy hardening
+- [ ] Baseline Group Policy implementation
 - [ ] Workstation domain joining and validation
 - [ ] File shares and NTFS permissions
 - [ ] AGDLP resource access testing
+- [ ] CSV duplicate handling and provisioning report validation
+- [ ] Week 2 completion report
+
+**Status: In progress**
+
+**Current implementation week:** Week 2
+
+**Current milestone:** Account lockout policy hardening and
+functional validation of delegated administrative permissions.
+
+**Next action:** Back up the Default Domain Policy before
+implementing account lockout settings.
+
+**Next milestone:** Complete least-privilege testing, Group Policy
+implementation and departmental resource access management.
 
 **Status: In progress**
 
@@ -336,27 +365,60 @@ This project provides practical exposure to:
 
 ## Project Status
 
-**Currently in development.**
+**Currently in development — Week 2 of the six-week implementation roadmap.**
 
-The Hyper-V infrastructure and core Active Directory services have been deployed and validated. Initial Windows Server security baseline assessments and controlled security improvements have been performed.
+Last updated: December 30, 2026.
 
-Enterprise Active Directory administration has progressed to the successful implementation and validation of:
+| Week | Implementation milestone | Status |
+|---|---|---|
+| 1 | Infrastructure, networking and Windows Server security | Nearly complete |
+| 2 | Active Directory user, group and resource administration | In progress |
+| 3 | Microsoft Entra ID and hybrid identity | Planned |
+| 4 | Hybrid device identity and endpoint management | Planned |
+| 5 | Identity security and endpoint protection | Planned |
+| 6 | Monitoring, vulnerability management and incident response | Planned |
 
+### Latest Implementation Achievements
+
+- Operational Hyper-V and Windows Server infrastructure.
+- Validated Active Directory, DNS and DHCP services.
 - Enterprise organizational unit hierarchy.
-- Five departmental organizational units.
-- Ten fictional employee accounts.
+- Ten fictional employee accounts across five departments.
 - Seven Global Security Groups.
 - Four Domain Local Security Groups.
-- AGDLP security group nesting.
+- Validated AGDLP security group nesting.
 - CSV-based PowerShell user provisioning.
-- Departmental user OU placement.
-- Departmental security group memberships.
+- Separate standard and privileged administrative identities.
+- Scoped Helpdesk administrative delegation.
+- Active Directory ACL validation.
+- Remote Active Directory administration using RSAT.
+- Successful delegated employee password reset.
+- Successful forced password change validation.
+- Domain password and account lockout policy assessment.
 
-The next implementation milestone focuses on delegated administration, privileged account separation, and least-privilege access.
+### Current Security Finding
 
-Implementation evidence, PowerShell scripts, screenshots, diagnostic reports, and technical findings are added incrementally as each stage is completed.
+The default domain account lockout threshold is configured as zero, meaning automatic account lockout is disabled for
+accounts governed by this policy.
 
-This repository serves as a practical technical portfolio demonstrating ongoing development in enterprise IT systems administration, identity and access management, infrastructure security and cybersecurity.
+Controlled remediation is in progress.
+
+### Outstanding Implementation Activities
+
+- Windows Server patch assessment and audit policy review.
+- Final reconciliation of WinRM firewall evidence.
+- Account lockout policy hardening.
+- Delegated account unlocking and least-privilege testing.
+- Group Policy implementation.
+- Departmental file shares and NTFS permissions.
+- Permitted and denied resource access validation.
+- Week 2 implementation completion report.
+
+Implementation evidence, PowerShell scripts, screenshots, diagnostic reports and technical findings are added incrementally
+as each milestone is validated.
+
+This repository serves as a practical technical portfolio demonstrating enterprise IT systems administration, identity
+and access management, infrastructure security, automation and cybersecurity.
 
 ---
 
