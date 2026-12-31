@@ -10,19 +10,16 @@
 
 ## Security Finding
 
-The default domain account lockout threshold was configured
-as zero, disabling automatic account lockout after repeated
+The default domain account lockout threshold was configured as zero, disabling automatic account lockout after repeated
 failed authentication attempts.
 
 ## Risk Assessment
 
-The absence of an account lockout threshold increases
-exposure to repeated password-guessing attempts.
+The absence of an account lockout threshold increases exposure to repeated password-guessing attempts.
 
 ## Security Remediation
 
-The Default Domain Policy was backed up before implementing
-the following security settings:
+The Default Domain Policy was backed up before implementing the following security settings:
 
 | Policy | Previous Value | New Value |
 |---|---|---|
@@ -63,12 +60,9 @@ the following security settings:
 
 ## Security Outcome
 
-Automatic account lockout has been enabled and functionally
-validated. Employee account recovery has also been tested.
+Automatic account lockout has been enabled and functionally validated. Employee account recovery has also been tested.
 
-Account lockout provides an additional security control
-against repeated password-guessing attempts but must be
-supported by other identity protection controls.
+Account lockout provides an additional security control against repeated password-guessing attempts but must be supported by other identity protection controls.
 
 ## Remaining Activities
 
