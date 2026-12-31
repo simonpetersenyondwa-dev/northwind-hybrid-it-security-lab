@@ -1,0 +1,35 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261231002143
+Username: CORP\Administrator
+RunAs User: CORP\Administrator
+Configuration Name: 
+Machine: DC01 (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\system32\WindowsPowerShell\v1.0\PowerShell_ISE.exe
+Process ID: 5924
+PSVersion: 5.1.20348.5622
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.5622
+BuildVersion: 10.0.20348.5622
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Lab\Logs\AD-Delegation-Audit-20261231-002143.log
+Starting AD delegation audit...
+Objects discovered: 40
+
+Name               Count
+----               -----
+GG-Helpdesk-Admins    48
+
+
+ACE records found: 48
+CSV report: C:\Lab\Reports\AD-Delegation-Audit-20261231-002143.csv
+Text report: C:\Lab\Reports\AD-Delegation-Audit-20261231-002143.txt
+Audit completed.
+**********************
+Windows PowerShell transcript end
+End time: 20261231002144
+**********************
