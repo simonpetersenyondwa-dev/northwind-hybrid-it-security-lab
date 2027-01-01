@@ -1,0 +1,2 @@
+﻿"ComputerName","ApprovedComputer","OperatingSystem","Version","BuildNumber","Architecture","Domain","PartOfDomain","RAMGB","PowerShellVersion"
+"PC-HR01","True","Microsoft Windows 11 Pro","10.0.26300","26300","64-bit","WORKGROUP","False","4","5.1.26100.9444"

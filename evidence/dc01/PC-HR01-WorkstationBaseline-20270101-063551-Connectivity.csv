@@ -1,0 +1,7 @@
+﻿"Service","Port","Destination","Reachable","Status"
+"DNS","53","192.168.50.10","True","PASS"
+"Kerberos","88","192.168.50.10","True","PASS"
+"RPC","135","192.168.50.10","True","PASS"
+"LDAP","389","192.168.50.10","True","PASS"
+"SMB","445","192.168.50.10","True","PASS"
+"KerberosPassword","464","192.168.50.10","True","PASS"

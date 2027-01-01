@@ -1,0 +1,4 @@
+﻿"Record","Type","Answer","Status"
+"DC01.corp.nexatechit.com","A","192.168.50.10","PASS"
+"_ldap._tcp.dc._msdcs.corp.nexatechit.com","SRV","192.168.50.10; dc01.corp.nexatechit.com","PASS"
+"_kerberos._tcp.corp.nexatechit.com","SRV","192.168.50.10; dc01.corp.nexatechit.com","PASS"
