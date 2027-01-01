@@ -1,0 +1,3 @@
+﻿"TestID","Control","Expected","Actual","Status"
+"EA-001","Effective administrator token","False","False","PASS"
+"EA-002","Security event log access","False","False","PASS"
