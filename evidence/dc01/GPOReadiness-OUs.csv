@@ -1,0 +1,5 @@
+﻿"Name","DistinguishedName","ProtectedFromAccidentalDeletion","InheritanceBlocked","DirectGPOs","InheritedGPOs"
+"Northwind","OU=Northwind,DC=corp,DC=nexatechit,DC=com",,"False","","Default Domain Policy"
+"Computers","OU=Computers,OU=Northwind,DC=corp,DC=nexatechit,DC=com",,"False","","Default Domain Policy"
+"Workstations","OU=Workstations,OU=Computers,OU=Northwind,DC=corp,DC=nexatechit,DC=com",,"False","","Default Domain Policy"
+"Servers","OU=Servers,OU=Computers,OU=Northwind,DC=corp,DC=nexatechit,DC=com",,"False","","Default Domain Policy"

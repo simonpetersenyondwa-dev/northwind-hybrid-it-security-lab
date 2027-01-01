@@ -1,0 +1,3 @@
+﻿"Name","DNSHostName","OperatingSystem","Enabled","LastLogonDate","Scope","DistinguishedName"
+"DC01","DC01.corp.nexatechit.com","Windows Server 2022 Standard Evaluation","True","12/29/2026 6:24:01 PM","Outside Deployment Scope","CN=DC01,OU=Domain Controllers,DC=corp,DC=nexatechit,DC=com"
+"SYNC01","SYNC01.corp.nexatechit.com","Windows Server 2022 Standard Evaluation","True","12/30/2026 10:50:33 PM","Member Server","CN=SYNC01,OU=Servers,OU=Computers,OU=Northwind,DC=corp,DC=nexatechit,DC=com"
