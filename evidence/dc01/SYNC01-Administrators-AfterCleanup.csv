@@ -1,0 +1,3 @@
+"Name","ObjectClass","PrincipalSource"
+"CORP\Domain Admins","Group","ActiveDirectory"
+"SYNC01\Administrator","User","Local"
