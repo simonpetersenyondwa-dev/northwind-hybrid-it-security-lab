@@ -1,0 +1,43 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261231195349
+Username: CORP\Administrator
+RunAs User: CORP\Administrator
+Configuration Name: 
+Machine: SYNC01 (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 7136
+PSVersion: 5.1.20348.5622
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.5622
+BuildVersion: 10.0.20348.5622
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Lab\Logs\SYNC01-AdminConfiguration-20261231-195348.log
+
+
+ServerName         : SYNC01
+Domain             : corp.nexatechit.com
+TargetGroup        : CORP\GG-Server-Admins
+TargetSID          : S-1-5-21-2226582330-4006184390-3944439044-1112
+Action             : No change required
+BeforeCount        : 3
+AfterCount         : 3
+MembershipVerified : True
+RemovedMembers     : 0
+ValidationPassed   : True
+Timestamp          : 2026-12-31 19:53:49
+
+
+
+Configuration validation: PASS
+Before report: C:\Lab\Reports\SYNC01-Administrators-Before-20261231-195348.csv
+After report: C:\Lab\Reports\SYNC01-Administrators-After-20261231-195348.csv
+Change report: C:\Lab\Reports\SYNC01-AdminConfiguration-20261231-195348.csv
+**********************
+Windows PowerShell transcript end
+End time: 20261231195349
+**********************
